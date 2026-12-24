@@ -45,6 +45,7 @@ For claude.ai or the Claude desktop app, see [Install](#install) below.
 ### Prices: the same ticket, checked in several places
 
 - It first asks whether you want nonstop flights and whether you prefer an airline, then checks the same flight or room on the airline site, Trip.com, Booking.com, Expedia and Vio, takes the cheapest and names where it came from.
+- For Trip.com it tries the [official search service](https://github.com/Trip-com-Group/trip-deals-plugin) first (hotels, flights, trains, cars; no key). Trip.com has currently suspended searches, so until they return it checks the website instead.
 - Flights are always compared with one carry-on bag per traveler; foreign currencies are converted at Bank of Canada rates.
 - Every price carries the date it was checked; anything it cannot find is marked as an estimate, never made up. Car rentals are priced for the driver's real age, licence and rental period, including young-driver fees and insurance.
 
